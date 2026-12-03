@@ -3,7 +3,7 @@ name: launch-an-app
 description: Use when publishing a new app or a major update to the App Store or Google Play, preparing App Store Connect or Play Console for a first release, filling in App Privacy, the age rating or Data safety, getting through App Review, answering a rejection, or planning what to do in the first weeks after launch.
 license: MIT
 metadata:
-  version: '2.0.1'
+  version: '2.0.2'
 ---
 
 # Launch an App
@@ -64,7 +64,7 @@ Count the App Store's limits as App Store Connect shows them: emoji and flags ca
 | Name (title) | 30 | 30 |
 | Subtitle | 30 | none |
 | Short description | none | 80 |
-| Keywords | 100 (comma separated) | none |
+| Keywords | 100 UTF-16 characters as App Store Connect counts them (comma separated) | none |
 | Promotional text | 170 | none |
 | Description | 4,000 | 4,000 (full description) |
 

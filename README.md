@@ -1,6 +1,6 @@
 # Mobile app skills
 
-Free agent skills for the jobs of running a mobile app: store optimization, review replies, Apple Ads, app metrics, building and launching.
+Free agent skills for the jobs of running a mobile app: store optimization, review replies, Apple Ads and app metrics.
 
 ## Install
 

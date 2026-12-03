@@ -3,14 +3,14 @@ name: apple-search-ads
 description: Use when setting up, auditing or optimizing Apple Ads (Apple Search Ads) campaigns, choosing between Manage Bids and Maximize Conversions, structuring campaigns per country, choosing keywords, match types and negative keywords, setting or stepping a starting bid, moving bids or budgets, mining search term reports, cutting wasted spend, reading whether a change worked, or judging whether Apple Ads spend pays back.
 license: MIT
 metadata:
-  version: '2.1.0'
+  version: '2.1.1'
 ---
 
 # Apple Ads (Apple Search Ads)
 
 Apple Ads shows an app as an ad in the App Store:
 
-- in search results: at the top, and since March 2026 also further down the results page (you cannot choose or bid for a position);
+- in search results: at the top or further down the results page (you cannot choose or bid for a position);
 - on the Search tab and the Today tab;
 - on other apps' product pages.
 
@@ -207,7 +207,7 @@ End the audit with the three changes worth the most money, each with its current
 
 ## A worked example
 
-*Pocket Ledger*, a demo budgeting app, launching in the UK.
+*Pocket Budget*, a demo budgeting app, launching in the UK.
 
 1. **Value:**
    - 640 UK downloads in the last 90 days, 21 of them paying, so the country has a clear read;
@@ -215,7 +215,7 @@ End the audit with the three changes worth the most money, each with its current
    - break-even cost per download is $2.40.
 2. **Budget:** 300 paid downloads over 30 days at an expected $2 each is about $600, so $20 a day, or about $3.33 a campaign across six.
 3. **Structure:**
-   - brand ("pocket ledger");
+   - brand ("pocket budget");
    - 25 exact terms ("budget planner", "expense tracker", ...);
    - two rivals;
    - search match;

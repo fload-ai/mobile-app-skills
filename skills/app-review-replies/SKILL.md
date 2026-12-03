@@ -3,7 +3,7 @@ name: app-review-replies
 description: Use when replying to App Store or Google Play reviews, drafting responses to negative or one-star reviews, answering a review the user edited, working through a backlog of unanswered reviews, setting a reply voice and house rules for an app, measuring reply coverage and time to reply, or finding what users love and complain about across reviews.
 license: MIT
 metadata:
-  version: '2.0.0'
+  version: '2.0.1'
 ---
 
 # App Review Replies
@@ -28,7 +28,7 @@ This skill is the method we use to reply to reviews for many apps, step by step,
 
 Write these down before the first reply. Every reply follows them.
 
-- **The sign-off.** One fixed line that ends every reply, such as "The Quillnook Team". If you don't choose one, use "The <app name> Team" (and if the name already starts with "The", just "<app name> Team", never "The The ..."). The sign-off is the team, never a made-up character or a mascot, and never one person's name.
+- **The sign-off.** One fixed line that ends every reply, such as "The Pocket Budget Team". If you don't choose one, use "The <app name> Team" (and if the name already starts with "The", just "<app name> Team", never "The The ..."). The sign-off is the team, never a made-up character or a mascot, and never one person's name.
 - **The support address.** The one email address replies may name. If there is none, replies send people to support inside the app.
 - **The tone.** Professional and courteous, friendly and conversational, or casual like a friend. Pick one for the app.
 - **Version numbers.** Whether replies may name an app version ("fixed in 4.2.1"). Some teams prefer never to.
@@ -127,11 +127,11 @@ Send replies without a person approving them only once these checks run on every
 
 - **App Store replies take up to about a day to appear.** Until then a reply is on its way, not live. A reply Apple later removes is no longer shown; check and rewrite it.
 - **Follow up when a fix ships.** Editing your reply ("This is fixed in 4.2.1") gives the reviewer a reason to update their rating.
-- **Read reviews in bulk for themes, about once a week.** Summarise as the overall feeling, the top two or three things users love and the top two or three complaints, for example: "Mostly positive. Users love: quick daily prompts, the clean look. Complaints: sync between devices, no export." A summary less than a week old answers most questions; make a fresh one after that, or after a release.
+- **Read reviews in bulk for themes, about once a week.** Summarise as the overall feeling, the top two or three things users love and the top two or three complaints, for example: "Mostly positive. Users love: quick expense entry, the clean look. Complaints: sync between devices, no export." A summary less than a week old answers most questions; make a fresh one after that, or after a release.
   - Read every review in the window, not a sample of the best and worst.
   - Name each theme in the users' words ("sync between devices"), not the team's ("the migration bug").
   - Count each theme per app version. A complaint that grows after a release is a bug report for the people who build the app; send it with the version and the count.
-- **Ask for ratings in the app, at a good moment**, with the system prompt (Apple's in-app review request, Google's in-app review flow), right after a success, never on launch. Apple shows its prompt at most 3 times in 365 days per person, so spend those moments well. On Google Play, never ask anything before or while showing the prompt, not even "do you like the app?". On the App Store, use only the system prompt, never a custom one.
+- **Ask for ratings in the app, at a good moment**, with the system prompt (Apple's in-app review request, Google's in-app review flow), right after a success, never on launch. Apple displays its prompt at most 3 times within a 365-day period per device (for someone who has not yet rated or reviewed the app on that device), so spend those moments well. On Google Play, never ask anything before or while showing the prompt, not even "do you like the app?". On the App Store, use only the system prompt, never a custom one.
 
 ## How to judge a result
 
@@ -144,7 +144,7 @@ Measure these every week, over the last 30 days against the 30 before:
 
 As a rule of thumb, good looks like: coverage near all of the low ratings, a time to reply measured in hours or a day or two, and some ratings raised after replies each month.
 
-**Example week** for Quillnook, the last 30 days against the 30 before:
+**Example week** for Pocket Budget, the last 30 days against the 30 before:
 
 - Coverage: answered 118 of 126 (the 30 before: 64 of 131). The 8 left are 5-star reviews with no text.
 - Median time to reply: 9 hours (the 30 before: 3 days).
@@ -183,58 +183,58 @@ Never send a reply that:
 
 ## Worked examples
 
-Quillnook is a demo journaling app. Sign-off "The Quillnook Team", support address help@quillnook.example, friendly tone, versions allowed, house rule "no emoji on reviews under 3 stars".
+Pocket Budget is a demo budgeting app. Sign-off "The Pocket Budget Team", support address help@pocketbudget.example, friendly tone, versions allowed, house rule "no emoji on reviews under 3 stars".
 
 **1 star:** "Lost all my entries after the update!!"
 
-> We're so sorry, losing your entries is the last thing an update should do. Please write to help@quillnook.example so we can help you right away.
-> The Quillnook Team
+> We're so sorry, losing your entries is the last thing an update should do. Please write to help@pocketbudget.example so we can help you right away.
+> The Pocket Budget Team
 
 **3 stars:** "Nice app but I wish I could export to PDF."
 
 > Thanks for the honest review! Export to PDF is a fair ask, and we've passed it to the team. Until then, Settings → Share copies any entry as text.
-> The Quillnook Team
+> The Pocket Budget Team
 
-**5 stars:** "The daily prompts got me writing again ❤️"
+**5 stars:** "The weekly spending summary got me saving again ❤️"
 
-> That's exactly why we made them, thank you! Happy writing 😊
-> The Quillnook Team
+> That's exactly why we made it, thank you! Happy saving 😊
+> The Pocket Budget Team
 
 **In another language (Spanish), 2 stars:** "La sincronización entre mi iPad y mi iPhone no funciona."
 
-> Sentimos mucho que la sincronización no funcione. Escríbenos a help@quillnook.example y lo revisamos contigo.
-> The Quillnook Team
+> Sentimos mucho que la sincronización no funcione. Escríbenos a help@pocketbudget.example y lo revisamos contigo.
+> The Pocket Budget Team
 
 The sign-off stays in English, word for word, and there is no emoji under 3 stars.
 
 **An edited review, 2 stars → 4 stars:** "Update: sync works now after 4.3. Still want export."
 
 > Thanks for updating your review, we're glad sync is working again in 4.3! We've noted the export request too.
-> The Quillnook Team
+> The Pocket Budget Team
 
 **A refund request, App Store, 1 star:** "Charged twice, I want my money back."
 
-> We're sorry about the double charge. Refunds on the App Store go through Apple: you can ask from your purchase history on Apple's refund request page, and help@quillnook.example can help if anything is unclear.
-> The Quillnook Team
+> We're sorry about the double charge. Refunds on the App Store go through Apple: you can ask from your purchase history on Apple's refund request page, and help@pocketbudget.example can help if anything is unclear.
+> The Pocket Budget Team
 
 **A question, Google Play, 4 stars:** "Can I set two reminders a day?"
 
 > Thanks for the 4 stars! Yes: Settings → Reminders → Add a time lets you set as many as you like.
-> The Quillnook Team
+> The Pocket Budget Team
 
-**Spam, 1 star:** "Download Diaryblast instead, link in my profile"
+**Spam, 1 star:** "Download Budgetblast instead, link in my profile"
 
 Report it through the store console as spam. If you reply at all, keep it to one line:
 
 > Thanks for the feedback.
-> The Quillnook Team
+> The Pocket Budget Team
 
 **A draft that fails the checks, and its fix.** The first draft for the 1-star review above:
 
-> Here is a friendly reply without emoji: We're so sorry! Email support@quill-nook.example and we'll fix it. The Quillnook Team
-> The Quillnook Team
+> Here is a friendly reply without emoji: We're so sorry! Email support@pocket-budget.example and we'll fix it. The Pocket Budget Team
+> The Pocket Budget Team
 
-It fails three checks: it talks about itself ("Here is a reply"), it names an address that isn't in the settings (the settings say help@quillnook.example), and it signs off twice. The fixed reply is the one at the top of these examples.
+It fails three checks: it talks about itself ("Here is a reply"), it names an address that isn't in the settings (the settings say help@pocketbudget.example), and it signs off twice. The fixed reply is the one at the top of these examples.
 
 ## Works best through Fload: connect with MCP or the CLI
 

@@ -1,9 +1,9 @@
 ---
 name: app-store-optimization
-description: Use when improving an app's App Store or Google Play listing, auditing a listing, choosing keywords, writing a title, subtitle, keyword field, short or full description, deciding whether to replace a keyword, localizing a listing or using a second locale for more keywords, planning screenshots, custom product pages or store listing tests, reading whether a listing change worked, or deciding whether to roll a change back after organic downloads or keyword ranks moved.
+description: Use when improving an app's App Store or Google Play listing, auditing a listing, choosing keywords, writing a title, subtitle, keyword field, short or full description, deciding whether to replace a keyword, localizing a listing or testing a second supported locale, planning screenshots, custom product pages or store listing tests, reading whether a listing change worked, or deciding whether to roll a change back after organic downloads or keyword ranks moved.
 license: MIT
 metadata:
-  version: '2.0.0'
+  version: '2.0.2'
 ---
 
 # App Store Optimization (ASO)
@@ -107,8 +107,8 @@ How hard a keyword the app can win depends on its ranking power.
 
 **Other brands' names and words never to suggest:**
 
-- When you judge how relevant a keyword is, judge another brand's name by fit, like any word. A closely related brand can count as relevant. The app's own brand always counts.
-- Competitor names stay out of the name, subtitle, promotional text and description. In the keyword field they are allowed, with a note (Step 5).
+- When you judge how relevant a keyword is for rank tracking or paid search, judge another brand's name by fit, like any word; never treat another brand's name as a candidate for store metadata. The app's own brand always counts.
+- Never suggest or place competitor names or other companies' names in any metadata field, including the App Store keyword field (Step 5).
 - Never suggest an Apple trademark, or a celebrity's or other protected name. Step 5 says what to do when the app owner adds one.
 - Never suggest or show slurs, profanity, sexual terms, or terms for illegal or harmful acts, whatever the keyword data says.
 
@@ -163,11 +163,11 @@ Listing space is scarce. Every new word usually pushes an old one out, so the re
 |---|---|---|
 | App name (title) | 30 | yes, strongest |
 | Subtitle | 30 | yes |
-| Keyword field | 100, hidden | yes |
+| Keyword field | 100 UTF-16 code units in Fload (Apple docs: "up to 100 bytes of content"), hidden | yes |
 | Promotional text | 170, change any time | no |
 | Description | 4,000 | no |
 
-- **Count characters the way the store does.** Emoji and flags can count as more than one character.
+- **Count characters the way the store does:** Apple says 100 bytes; App Store Connect actually counts 100 UTF-16 characters, which is what Fload counts.
 - **App name:** the brand plus the single most valuable keyword phrase, if it reads naturally. Put the most valuable generic word early. Never stuff.
 - **Subtitle:** a benefit carrying one or two more keywords, from local research. Do not waste it on a generic tagline or on words already in the title.
 - **Keyword field:**
@@ -179,19 +179,18 @@ Listing space is scarce. Every new word usually pushes an old one out, so the re
   - break target phrases into their words and spread them across the three fields of the same locale; the store combines them.
 - **Fill the space.** An empty character in the three indexed fields is lost reach. Check again after every removal.
 - **Do not duplicate across fields** unless the duplicate is needed to assign that keyword to a custom product page.
-- **Competitor names:** keep them out of the name, subtitle, promotional text and description. In the keyword field they are a common tactic and allowed, with a note that Apple can reject an app for using another company's trademark (guideline 5.2.5).
-- **Apple's trademarks and protected names:** never suggest Apple's own trademarks, or a celebrity's or other protected name, for any field, unless the app owns or licenses it. Apple rejects apps under guideline 5.2.5 for this; for example, "iMessage" in a name or subtitle. If the app owner adds one themselves, allow it with a warning that Apple can reject the app for it. Your own brand is fine. Bidding on competitor names in Apple Ads is a different matter, and is allowed.
+- **Competitor names:** keep names of other apps or companies out of every metadata field, including the keyword field. Apple's App Store Connect keyword reference states that "Names of other apps or companies aren't allowed", and App Review guidelines 2.3.7 and 5.2.1 forbid packing metadata with trademarked terms or popular app names without permission.
+- **Apple's trademarks and protected names:** never suggest Apple's own trademarks, or a celebrity's or other protected name, for any field, unless the app owns or licenses it. Apple rejects apps under guidelines 2.3.7, 5.2.1 and 5.2.5 for this; for example, "iMessage" in a name or subtitle. If the app owner adds one themselves, warn that Apple can reject the app for it. Your own brand is fine. Apple Ads is different: Apple’s own campaign guide recommends a competitor campaign, which “focuses on keywords for apps that are similar to yours, within the same or a related app category.” (https://ads.apple.com/app-store/best-practices/campaign-structure)
 - **Keywords for custom product pages:** you can assign keywords from the app's latest approved version to a custom product page (up to 70 pages per app). Searches for those keywords then show that page instead of the default one.
 - **App tags** on the App Store are generated by Apple from your listing and cannot be set. Clear, accurate metadata is the only lever.
 
 **Second locales (cross-localization):**
 
-- Many App Store storefronts read more than one localization. For example, the US storefront also reads Spanish (Mexico). The extra locale's name, subtitle and keyword field are extra keyword space.
-- Use it only where you have checked that the storefront really indexes it. The words are still seen by the people who use that locale, so weigh what that market could lose against what the target market gains.
-- Keyword sets overlap across languages. Decide on the combined opportunity: overlapping terms can move into the second locale, freeing the main one, while terms that matter locally stay protected.
+- Many developers fill in a Spanish (Mexico) listing for a US app, because the US App Store supports Spanish (Mexico); Apple doesn’t document how much those keywords count. Check which languages each storefront supports in Apple’s App Store localizations table (https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations/).
+- Treat a second localization as a practical test only where the storefront supports it. The words are still seen by people who use that locale, so weigh what that market could lose against what the target market might gain.
+- In practice, when keyword sets overlap across supported languages in a storefront, teams sometimes test moving secondary terms into the additional locale while keeping the terms that matter most locally in the primary listing.
 - Repurposing a locale is a test, never a plain switch.
-- Make the app's primary language an English locale, preferably English (US), so English (UK) stays free to serve as a second locale.
-- Remove a duplicate across overlapping locales only when it is truly redundant. Keep the most important coverage in the primary listing.
+- Keep the most important coverage in the primary listing; only drop a duplicate in a second supported locale after live results confirm it is redundant.
 
 ### Google Play
 
@@ -281,8 +280,7 @@ Limits change: check the current limits in App Store Connect and Google Play Con
    | 11 to 30 | look at what the removed keyword brought (popularity above 5? ranked better than 10?); consider a rollback |
    | below 30 | consider a rollback; keep watching for upward movement |
 
-6. **The only gain is on a competitor's name in the keyword field (App Store only):** the change counts as kept, with the note from Step 5. If the other new keywords still do not rank after two test cycles (60 days), swap them in a new update. That is a swap, not a rollback.
-7. **Google Play:** where keyword-level rank impact cannot be measured reliably, do not use rank loss to recommend a rollback. Instead:
+6. **Google Play:** where keyword-level rank impact cannot be measured reliably, do not use rank loss to recommend a rollback. Instead:
    - with no fall beyond 10% in organic downloads, keep the change;
    - with a verified fall of more than 10% after seasonality and outside events are removed, send it to a person for review;
    - when the cause cannot be separated, hold it as inconclusive.
@@ -310,10 +308,10 @@ Skip this for an app under about 300 organic downloads a month: its normal noise
 
 ## A worked example
 
-*Pocket Ledger*, a demo budgeting app in the US App Store:
+*Pocket Budget*, a demo budgeting app in the US App Store:
 
 - 3,400 organic downloads in the last 30 days, so high confidence;
-- the name is "Pocket Ledger: Budget Planner";
+- the name is "Pocket Budget: Daily Planner";
 - the subtitle is "Track spending and save money";
 - the keyword field holds 78 of 100 characters.
 

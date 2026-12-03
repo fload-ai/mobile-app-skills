@@ -25,9 +25,9 @@ A row that fails becomes a recommendation, with its decision (proceed, test, hol
 | The same keyword in overlapping localizations of one storefront | App Store | Remove only true redundancy, and keep the main coverage in the primary listing. |
 | Keywords translated one to one | Both | Research each market in its own language. |
 | Chinese, Japanese or Korean listings translated literally | Both | Rewrite natively, with a native speaker's review. |
-| No second locale used for extra keywords | App Store | Map which storefronts read which localizations, then use a second locale's space for words that do not fit the primary one. |
-| A competitor's name in the app name, subtitle, promotional text or description | Both | Move it out. In the App Store keyword field it is allowed, with a note that Apple can reject an app for using another company's trademark (guideline 5.2.5). |
-| Apple's own trademarks (such as "iMessage") or celebrities' or other protected names in any metadata field | Both | Warn the app owner that it can get the app rejected (guideline 5.2.5 on the App Store), unless the app owns or licenses it. Keeping it is the owner's call. |
+| Second supported locale not tested | App Store | Check Apple’s App Store localizations table (https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations/) for additional languages a storefront supports; as practice, teams often test a second locale (such as Spanish (Mexico) for the US), though Apple doesn’t document how much those keywords count. Weigh what that locale’s readers see, and treat any change as a test. |
+| A competitor's name or another company's name in any metadata field (including the App Store keyword field) | Both | Remove it. Apple's App Store Connect keyword reference states that "Names of other apps or companies aren't allowed" (App Review guidelines 2.3.7 and 5.2.1). |
+| Apple's own trademarks (such as "iMessage") or celebrities' or other protected names in any metadata field | Both | Warn the app owner that it can get the app rejected (guidelines 2.3.7, 5.2.1 and 5.2.5 on the App Store), unless the app owns or licenses it. Keeping it is the owner's call. |
 | Google Play tags missing or weak | Google Play | Choose only accurate, relevant tags. |
 | Primary or secondary category a poor fit | Both | Check truthful fit, browse relevance and chart eligibility. The secondary category exists on the App Store only. |
 
