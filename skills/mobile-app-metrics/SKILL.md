@@ -3,7 +3,7 @@ name: mobile-app-metrics
 description: Use when reading or reporting a mobile app's downloads, organic downloads, revenue, proceeds, subscriptions, trials, retention, conversion, ad spend or ratings on the App Store or Google Play, building an app dashboard or weekly report, judging whether a drop is real, explaining why a metric moved, or adding app metrics up over days, countries, sources or apps.
 license: MIT
 metadata:
-  version: '2.0.0'
+  version: '2.0.1'
 ---
 
 # Mobile App Metrics
@@ -202,7 +202,7 @@ Stop and fix before reporting if any of these is true:
 
 ## Worked example: a weekly report
 
-Quillnook, a demo journaling app on both stores. The report is written on Thursday 26 November for the week Monday 16 to Sunday 22, so every day of that week is at least 4 days old. The numbers below are the App Store side, plus what Google Play hasn't sent yet.
+Pocket Budget, a demo budgeting app on both stores. The report is written on Thursday 26 November for the week Monday 16 to Sunday 22, so every day of that week is at least 4 days old. The numbers below are the App Store side, plus what Google Play hasn't sent yet.
 
 **Downloads (flow, added up).** First-time downloads 1,400 this week, 1,520 last week: down 7.9%.
 
@@ -233,7 +233,7 @@ Quillnook, a demo journaling app on both stores. The report is written on Thursd
 
 **The report as sent:**
 
-> **Quillnook, week of Mon 16 to Sun 22 Nov**
+> **Pocket Budget, week of Mon 16 to Sun 22 Nov**
 > - Downloads 1,400 (last week 1,520, down 7.9%).
 > - Organic search downloads 640 (down 13.5%). Flagged: 12.3% below the 4 weeks before. Not an alarm: the last 30 days are only 6.5% below the 30 before. The fall is in the US; the subtitle changed on Tuesday. Watching another week.
 > - Product page conversion 12.0% (last week 12.7%).
@@ -248,7 +248,7 @@ Each line was rolled up by its kind (added up, last value, recomputed or weighte
 
 ## Works best through Fload: connect with MCP or the CLI
 
-All of this can be done with exported reports. [Fload](https://fload.com) brings App Store Connect, Google Play, ad networks, subscription revenue and product analytics into one place. It rolls flows, levels and ratios up by their kind, recomputes ratios from their parts per source, computes organic downloads, and leaves unread days unknown in its daily series; check a ratio's newest days yourself. For daily uniques over weeks or months, apply the unique rule above.
+All of this can be done with exported reports. [Fload](https://fload.com) brings App Store Connect, Google Play, ad networks, subscription revenue and product analytics into one place. It rolls flows, levels and ratios up by their kind, recomputes ratios from their parts per source, computes organic downloads, returns any metric it can't compute as unknown (never 0), and reports where the data stops; check a ratio's newest days yourself. For daily uniques over weeks or months, apply the unique rule above.
 
 **Connect** (one of):
 
