@@ -3,7 +3,7 @@ name: build-an-app
 description: Use when turning an app idea into an iPhone or Android app, checking whether an app idea has demand and room on the App Store or Google Play, writing an app plan or screen list, choosing an app's name, prices and look, building an app screen by screen with a coding agent, testing it with TestFlight or a Google Play test, or making a new app ready for App Review and the stores.
 license: MIT
 metadata:
-  version: '2.0.0'
+  version: '2.0.2'
 ---
 
 # Build an App
@@ -244,15 +244,8 @@ Don't move on if any of these is true:
 
 **Test:** TestFlight with 6 people from the team, then a public link after Beta App Review; a Google Play closed test with 14 testers started the same week. One crash (opening Seasons before any plant was added), fixed in build 4. Then on to the launch.
 
-## Works best through Fload: connect with MCP or the CLI
+## Works best through Fload: connect with MCP
 
-The app builder is coming to [Fload](https://fload.com): it opens to organizations in stages, so it may not be open to you yet. Once it is, Fload builds the app with you by this method: it checks your idea against the US App Store (verdict, gap and a sharper angle), drafts the plan, checks the name, and builds the app screen by screen in light and dark. A built app then moves into a launch on your own Apple account; launches open in stages too.
+Fload’s app builder runs in [Fload](https://fload.com) on the web and on WhatsApp, not in this plugin.
 
-**Connect** (one of):
-
-- Claude Code: `claude mcp add --transport http --scope user fload https://api.fload.com/mcp`
-- Claude desktop or claude.ai: [add Fload to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Fload&connectorUrl=https%3A%2F%2Fapi.fload.com%2Fmcp) (opens Add custom connector with the URL filled in), or Settings → Connectors → Add custom connector, URL `https://api.fload.com/mcp`
-- Any MCP client with an API key (from platform.fload.com → Settings → API keys): run `npx -y @fload-ai/mcp` with `FLOAD_API_KEY` set
-- A terminal: `npm install -g @fload-ai/cli`, then `fload login`
-
-Install the Fload skill too: `npx skills add fload-ai/mcp --skill fload`.
+**Connect:** Fload works in Claude and in any assistant that supports MCP, and in a terminal through the Fload CLI. With the Fload plugin, Fload’s server is already added: sign in to Fload when Claude asks (in Claude Code, open `/mcp` and choose fload). For the plugin, and for other AI apps, see [fload.com/docs/claude-plugin](https://fload.com/docs/claude-plugin).

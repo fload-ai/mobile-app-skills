@@ -3,7 +3,7 @@ name: mobile-app-metrics
 description: Use when reading or reporting a mobile app's downloads, organic downloads, revenue, proceeds, subscriptions, trials, retention, conversion, ad spend or ratings on the App Store or Google Play, building an app dashboard or weekly report, judging whether a drop is real, explaining why a metric moved, or adding app metrics up over days, countries, sources or apps.
 license: MIT
 metadata:
-  version: '2.0.1'
+  version: '2.0.3'
 ---
 
 # Mobile App Metrics
@@ -250,11 +250,6 @@ Each line was rolled up by its kind (added up, last value, recomputed or weighte
 
 All of this can be done with exported reports. [Fload](https://fload.com) brings App Store Connect, Google Play, ad networks, subscription revenue and product analytics into one place. It rolls flows, levels and ratios up by their kind, recomputes ratios from their parts per source, computes organic downloads, returns any metric it can't compute as unknown (never 0), and reports where the data stops; check a ratio's newest days yourself. For daily uniques over weeks or months, apply the unique rule above.
 
-**Connect** (one of):
+**Connect:** Fload works in Claude and in any assistant that supports MCP, and in a terminal through the Fload CLI. With the Fload plugin, Fload’s server is already added: sign in to Fload when Claude asks (in Claude Code, open `/mcp` and choose fload). For the plugin, and for other AI apps, see [fload.com/docs/claude-plugin](https://fload.com/docs/claude-plugin).
 
-- Claude Code: `claude mcp add --transport http --scope user fload https://api.fload.com/mcp`
-- Claude desktop or claude.ai: [add Fload to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Fload&connectorUrl=https%3A%2F%2Fapi.fload.com%2Fmcp) (opens Add custom connector with the URL filled in), or Settings → Connectors → Add custom connector, URL `https://api.fload.com/mcp`
-- Any MCP client with an API key (from platform.fload.com → Settings → API keys): run `npx -y @fload-ai/mcp` with `FLOAD_API_KEY` set
-- A terminal: `npm install -g @fload-ai/cli`, then `fload login`
-
-**Tools:** `listAssets` first (every app tool takes the app's `assetId`); `discoverMetrics` and `getMetricGuidance` for what exists; `getMetrics` for a daily series and its total; `getComputedMetrics` for ratios from their parts; `getDownloadImpact` for a listing change against the same weeks last year; `getDashboardOverview` for the portfolio. For every Fload tool: `npx skills add fload-ai/mcp --skill fload`.
+**Tools:** `listAssets` first (every app tool takes the app's `assetId`); `discoverMetrics` and `getMetricGuidance` for what exists; `getMetrics` for a daily series and its total; `getComputedMetrics` for ratios from their parts; `getDownloadImpact` for a listing change against the same weeks last year; `getDashboardOverview` for the portfolio.

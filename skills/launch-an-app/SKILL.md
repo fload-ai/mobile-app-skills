@@ -3,7 +3,7 @@ name: launch-an-app
 description: Use when publishing a new app or a major update to the App Store or Google Play, preparing App Store Connect or Play Console for a first release, filling in App Privacy, the age rating or Data safety, getting through App Review, answering a rejection, or planning what to do in the first weeks after launch.
 license: MIT
 metadata:
-  version: '2.0.2'
+  version: '2.0.4'
 ---
 
 # Launch an App
@@ -245,11 +245,6 @@ Wrenleaf, a demo plant watering app, free for five plants with one yearly subscr
 
 Launches are coming to [Fload](https://fload.com): they open to organizations in stages, so they may not be open to you yet. Once they are, Fload carries a launch by this method: each step on App Store Connect and Google Play with who acts next, the first listing from what the app does (for an app built with Fload, the App Privacy answers and age rating too, each with its reason), keyword research before launch, the subscription Terms of Use check before you submit, and App Review's message point by point. Every change waits for your approval.
 
-**Connect** (one of):
+**Connect:** Fload works in Claude and in any assistant that supports MCP, and in a terminal through the Fload CLI. With the Fload plugin, Fload’s server is already added: sign in to Fload when Claude asks (in Claude Code, open `/mcp` and choose fload). For the plugin, and for other AI apps, see [fload.com/docs/claude-plugin](https://fload.com/docs/claude-plugin).
 
-- Claude Code: `claude mcp add --transport http --scope user fload https://api.fload.com/mcp`
-- Claude desktop or claude.ai: [add Fload to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Fload&connectorUrl=https%3A%2F%2Fapi.fload.com%2Fmcp) (opens Add custom connector with the URL filled in), or Settings → Connectors → Add custom connector, URL `https://api.fload.com/mcp`
-- Any MCP client with an API key (from platform.fload.com → Settings → API keys): run `npx -y @fload-ai/mcp` with `FLOAD_API_KEY` set
-- A terminal: `npm install -g @fload-ai/cli`, then `fload login`
-
-After launch, every other Fload tool applies. Install the Fload skill too: `npx skills add fload-ai/mcp --skill fload`.
+After launch, every other Fload tool applies.

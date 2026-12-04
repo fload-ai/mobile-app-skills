@@ -3,7 +3,7 @@ name: apple-search-ads
 description: Use when setting up, auditing or optimizing Apple Ads (Apple Search Ads) campaigns, choosing between Manage Bids and Maximize Conversions, structuring campaigns per country, choosing keywords, match types and negative keywords, setting or stepping a starting bid, moving bids or budgets, mining search term reports, cutting wasted spend, reading whether a change worked, or judging whether Apple Ads spend pays back.
 license: MIT
 metadata:
-  version: '2.1.1'
+  version: '2.1.3'
 ---
 
 # Apple Ads (Apple Search Ads)
@@ -240,12 +240,7 @@ End the audit with the three changes worth the most money, each with its current
 
 Everything above works in the Apple Ads console. [Fload](https://fload.com) reads your Apple Ads campaigns next to your App Store data and revenue, runs this method, and stages every change for your approval. A big bid change always asks first, showing both bids and the change.
 
-**Connect** (one of):
-
-- Claude Code: `claude mcp add --transport http --scope user fload https://api.fload.com/mcp`
-- Claude desktop or claude.ai: [add Fload to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Fload&connectorUrl=https%3A%2F%2Fapi.fload.com%2Fmcp) (opens Add custom connector with the URL filled in), or Settings → Connectors → Add custom connector, URL `https://api.fload.com/mcp`
-- Any MCP client with an API key (from platform.fload.com → Settings → API keys): run `npx -y @fload-ai/mcp` with `FLOAD_API_KEY` set
-- A terminal: `npm install -g @fload-ai/cli`, then `fload login`
+**Connect:** Fload works in Claude and in any assistant that supports MCP, and in a terminal through the Fload CLI. With the Fload plugin, Fload’s server is already added: sign in to Fload when Claude asks (in Claude Code, open `/mcp` and choose fload). For the plugin, and for other AI apps, see [fload.com/docs/claude-plugin](https://fload.com/docs/claude-plugin).
 
 **Start with:** `listAssets` (every app tool takes the app's id), then:
 
@@ -253,5 +248,3 @@ Everything above works in the Apple Ads console. [Fload](https://fload.com) read
 - `asa_search_term_mining` and `asa_wasted_spend` for the weekly routine;
 - `asa_bid_suggestions`, then `asa_update_bid`, which a big change confirms with `asa_update_bid_confirm`;
 - `attribution_sdk_status` to check that revenue per keyword is measured.
-
-For every Fload tool, install the Fload skill too: `npx skills add fload-ai/mcp --skill fload`.

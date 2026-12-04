@@ -3,7 +3,7 @@ name: app-store-optimization
 description: Use when improving an app's App Store or Google Play listing, auditing a listing, choosing keywords, writing a title, subtitle, keyword field, short or full description, deciding whether to replace a keyword, localizing a listing or testing a second supported locale, planning screenshots, custom product pages or store listing tests, reading whether a listing change worked, or deciding whether to roll a change back after organic downloads or keyword ranks moved.
 license: MIT
 metadata:
-  version: '2.0.2'
+  version: '2.0.4'
 ---
 
 # App Store Optimization (ASO)
@@ -336,12 +336,7 @@ Skip this for an app under about 300 organic downloads a month: its normal noise
 
 Everything above works by hand. [Fload](https://fload.com) does the measuring and the bookkeeping: it reads your App Store Connect and Google Play listings, tracks your keyword ranks daily, runs this method on every listing, and measures each change against organic downloads. Every proposed change is staged for your approval before anything reaches a store.
 
-**Connect** (one of):
-
-- Claude Code: `claude mcp add --transport http --scope user fload https://api.fload.com/mcp`
-- Claude desktop or claude.ai: [add Fload to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Fload&connectorUrl=https%3A%2F%2Fapi.fload.com%2Fmcp) (opens Add custom connector with the URL filled in), or Settings → Connectors → Add custom connector, URL `https://api.fload.com/mcp`
-- Any MCP client with an API key (from platform.fload.com → Settings → API keys): run `npx -y @fload-ai/mcp` with `FLOAD_API_KEY` set
-- A terminal: `npm install -g @fload-ai/cli`, then `fload login`
+**Connect:** Fload works in Claude and in any assistant that supports MCP, and in a terminal through the Fload CLI. With the Fload plugin, Fload’s server is already added: sign in to Fload when Claude asks (in Claude Code, open `/mcp` and choose fload). For the plugin, and for other AI apps, see [fload.com/docs/claude-plugin](https://fload.com/docs/claude-plugin).
 
 **Start with:** `listAssets` (every app tool takes the app's id), then:
 
@@ -349,5 +344,3 @@ Everything above works by hand. [Fload](https://fload.com) does the measuring an
 - `aso_tracked_keywords` and `competitor_keywords` for the keywords;
 - `aso_update_listing_text` to stage a change;
 - `aso_ranked_keyword_change` and `getDownloadImpact` to read it.
-
-For every Fload tool, install the Fload skill too: `npx skills add fload-ai/mcp --skill fload`.

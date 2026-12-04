@@ -3,7 +3,7 @@ name: app-review-replies
 description: Use when replying to App Store or Google Play reviews, drafting responses to negative or one-star reviews, answering a review the user edited, working through a backlog of unanswered reviews, setting a reply voice and house rules for an app, measuring reply coverage and time to reply, or finding what users love and complain about across reviews.
 license: MIT
 metadata:
-  version: '2.0.1'
+  version: '2.0.3'
 ---
 
 # App Review Replies
@@ -240,11 +240,6 @@ It fails three checks: it talks about itself ("Here is a reply"), it names an ad
 
 [Fload](https://fload.com) reads every review from App Store Connect and Google Play in one place, drafts replies by this method in your app's voice and each reviewer's language, learns your rules from your edits, groups reviews into themes, and stages each reply for your approval. Replies that send on their own are checked first for a doubled sign-off, repeated text, talk about itself, and any contact not in your settings.
 
-**Connect** (one of):
+**Connect:** Fload works in Claude and in any assistant that supports MCP, and in a terminal through the Fload CLI. With the Fload plugin, Fload’s server is already added: sign in to Fload when Claude asks (in Claude Code, open `/mcp` and choose fload). For the plugin, and for other AI apps, see [fload.com/docs/claude-plugin](https://fload.com/docs/claude-plugin).
 
-- Claude Code: `claude mcp add --transport http --scope user fload https://api.fload.com/mcp`
-- Claude desktop or claude.ai: [add Fload to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Fload&connectorUrl=https%3A%2F%2Fapi.fload.com%2Fmcp) (opens Add custom connector with the URL filled in), or Settings → Connectors → Add custom connector, URL `https://api.fload.com/mcp`
-- Any MCP client with an API key (from platform.fload.com → Settings → API keys): run `npx -y @fload-ai/mcp` with `FLOAD_API_KEY` set
-- A terminal: `npm install -g @fload-ai/cli`, then `fload login`, then for example `fload reviews --app "<your app>" --rating 1`
-
-**Tools:** `listAssets` first; `getReviews`, `review_stats`, `getReviewInsights`; `generateReviewReply`, `generateReviewReplies`, `review_stage_reply`; `translateReview`; `getActionItem` and `commandActionItems` (command "approve"). For every Fload tool: `npx skills add fload-ai/mcp --skill fload`.
+**Tools:** `listAssets` first; `getReviews`, `review_stats`, `getReviewInsights`; `generateReviewReply`, `generateReviewReplies`, `review_stage_reply`; `translateReview`; `getActionItem` and `commandActionItems` (command "approve").
