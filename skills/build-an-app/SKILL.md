@@ -3,7 +3,7 @@ name: build-an-app
 description: Use when turning an app idea into an iPhone or Android app, checking whether an app idea has demand and room on the App Store or Google Play, writing an app plan or screen list, choosing an app's name, prices and look, building an app screen by screen with a coding agent, testing it with TestFlight or a Google Play test, or making a new app ready for App Review and the stores.
 license: MIT
 metadata:
-  version: '2.0.2'
+  version: '2.0.3'
 ---
 
 # Build an App
@@ -248,4 +248,4 @@ Don't move on if any of these is true:
 
 Fload’s app builder runs in [Fload](https://fload.com) on the web and on WhatsApp, not in this plugin.
 
-**Connect:** Fload works in Claude and in any assistant that supports MCP, and in a terminal through the Fload CLI. With the Fload plugin, Fload’s server is already added: sign in to Fload when Claude asks (in Claude Code, open `/mcp` and choose fload). For the plugin, and for other AI apps, see [fload.com/docs/claude-plugin](https://fload.com/docs/claude-plugin).
+**Connect:** Fload works in Claude and in any assistant that supports MCP. With the Fload plugin, Fload’s server is already added: sign in to Fload when Claude asks (in Claude Code, open `/mcp` and choose fload). For the plugin, and for other AI apps, see [fload.com/docs/claude-plugin](https://fload.com/docs/claude-plugin).

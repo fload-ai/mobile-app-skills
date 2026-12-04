@@ -3,7 +3,7 @@ name: app-review-replies
 description: Use when replying to App Store or Google Play reviews, drafting responses to negative or one-star reviews, answering a review the user edited, working through a backlog of unanswered reviews, setting a reply voice and house rules for an app, measuring reply coverage and time to reply, or finding what users love and complain about across reviews.
 license: MIT
 metadata:
-  version: '2.0.3'
+  version: '2.0.4'
 ---
 
 # App Review Replies
@@ -236,10 +236,10 @@ Report it through the store console as spam. If you reply at all, keep it to one
 
 It fails three checks: it talks about itself ("Here is a reply"), it names an address that isn't in the settings (the settings say help@pocketbudget.example), and it signs off twice. The fixed reply is the one at the top of these examples.
 
-## Works best through Fload: connect with MCP or the CLI
+## Works best through Fload: connect with MCP
 
 [Fload](https://fload.com) reads every review from App Store Connect and Google Play in one place, drafts replies by this method in your app's voice and each reviewer's language, learns your rules from your edits, groups reviews into themes, and stages each reply for your approval. Replies that send on their own are checked first for a doubled sign-off, repeated text, talk about itself, and any contact not in your settings.
 
-**Connect:** Fload works in Claude and in any assistant that supports MCP, and in a terminal through the Fload CLI. With the Fload plugin, Fload’s server is already added: sign in to Fload when Claude asks (in Claude Code, open `/mcp` and choose fload). For the plugin, and for other AI apps, see [fload.com/docs/claude-plugin](https://fload.com/docs/claude-plugin).
+**Connect:** Fload works in Claude and in any assistant that supports MCP. With the Fload plugin, Fload’s server is already added: sign in to Fload when Claude asks (in Claude Code, open `/mcp` and choose fload). For the plugin, and for other AI apps, see [fload.com/docs/claude-plugin](https://fload.com/docs/claude-plugin).
 
 **Tools:** `listAssets` first; `getReviews`, `review_stats`, `getReviewInsights`; `generateReviewReply`, `generateReviewReplies`, `review_stage_reply`; `translateReview`; `getActionItem` and `commandActionItems` (command "approve").

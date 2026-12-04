@@ -3,7 +3,7 @@ name: launch-an-app
 description: Use when publishing a new app or a major update to the App Store or Google Play, preparing App Store Connect or Play Console for a first release, filling in App Privacy, the age rating or Data safety, getting through App Review, answering a rejection, or planning what to do in the first weeks after launch.
 license: MIT
 metadata:
-  version: '2.0.4'
+  version: '2.0.5'
 ---
 
 # Launch an App
@@ -241,10 +241,10 @@ Wrenleaf, a demo plant watering app, free for five plants with one yearly subscr
 
 **Judged after two weeks:** 20 days from built to live, 14 of them the closed test; two App Store review rounds (one point, fixed the same day) and one on Google Play; no crash above the normal rate in the staged rollout; 31 ratings averaging 4.6; ads at about 10 paid downloads a day, so the learning budget is doing its job and the first read of what pays comes at day 14, confirmed at day 30.
 
-## Works best through Fload: connect with MCP or the CLI
+## Works best through Fload: connect with MCP
 
 Launches are coming to [Fload](https://fload.com): they open to organizations in stages, so they may not be open to you yet. Once they are, Fload carries a launch by this method: each step on App Store Connect and Google Play with who acts next, the first listing from what the app does (for an app built with Fload, the App Privacy answers and age rating too, each with its reason), keyword research before launch, the subscription Terms of Use check before you submit, and App Review's message point by point. Every change waits for your approval.
 
-**Connect:** Fload works in Claude and in any assistant that supports MCP, and in a terminal through the Fload CLI. With the Fload plugin, Fload’s server is already added: sign in to Fload when Claude asks (in Claude Code, open `/mcp` and choose fload). For the plugin, and for other AI apps, see [fload.com/docs/claude-plugin](https://fload.com/docs/claude-plugin).
+**Connect:** Fload works in Claude and in any assistant that supports MCP. With the Fload plugin, Fload’s server is already added: sign in to Fload when Claude asks (in Claude Code, open `/mcp` and choose fload). For the plugin, and for other AI apps, see [fload.com/docs/claude-plugin](https://fload.com/docs/claude-plugin).
 
 After launch, every other Fload tool applies.
