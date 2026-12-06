@@ -3,7 +3,7 @@ name: mobile-app-metrics
 description: Use when reading or reporting a mobile app's downloads, organic downloads, revenue, proceeds, subscriptions, trials, retention, conversion, ad spend or ratings on the App Store or Google Play, building an app dashboard or weekly report, judging whether a drop is real, explaining why a metric moved, or adding app metrics up over days, countries, sources or apps.
 license: MIT
 metadata:
-  version: '2.0.4'
+  version: '2.0.5'
 ---
 
 # Mobile App Metrics
@@ -252,4 +252,4 @@ All of this can be done with exported reports. [Fload](https://fload.com) brings
 
 **Connect:** Fload works in Claude and in any assistant that supports MCP. With the Fload plugin, Fload’s server is already added: sign in to Fload when Claude asks (in Claude Code, open `/mcp` and choose fload). For the plugin, and for other AI apps, see [fload.com/docs/claude-plugin](https://fload.com/docs/claude-plugin).
 
-**Tools:** `listAssets` first (every app tool takes the app's `assetId`); `discoverMetrics` and `getMetricGuidance` for what exists; `getMetrics` for a daily series and its total; `getComputedMetrics` for ratios from their parts; `getDownloadImpact` for a listing change against the same weeks last year; `getDashboardOverview` for the portfolio.
+**Tools:** `listAssets` first (an app-level tool takes the app's id as `assetId`); `discoverMetrics` and `getMetricGuidance` for what exists; `getMetrics` for a daily series and its total; `getComputedMetrics` for ratios from their parts; `getDownloadImpact` for a listing change against the same weeks last year; `getDashboardOverview` for the portfolio.

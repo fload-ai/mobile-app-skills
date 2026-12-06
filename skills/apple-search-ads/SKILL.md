@@ -3,7 +3,7 @@ name: apple-search-ads
 description: Use when setting up, auditing or optimizing Apple Ads (Apple Search Ads) campaigns, choosing between Manage Bids and Maximize Conversions, structuring campaigns per country, choosing keywords, match types and negative keywords, setting or stepping a starting bid, moving bids or budgets, mining search term reports, cutting wasted spend, reading whether a change worked, or judging whether Apple Ads spend pays back.
 license: MIT
 metadata:
-  version: '2.1.4'
+  version: '2.1.5'
 ---
 
 # Apple Ads (Apple Search Ads)
@@ -242,7 +242,7 @@ Everything above works in the Apple Ads console. [Fload](https://fload.com) read
 
 **Connect:** Fload works in Claude and in any assistant that supports MCP. With the Fload plugin, Fload’s server is already added: sign in to Fload when Claude asks (in Claude Code, open `/mcp` and choose fload). For the plugin, and for other AI apps, see [fload.com/docs/claude-plugin](https://fload.com/docs/claude-plugin).
 
-**Start with:** `listAssets` (every app tool takes the app's id), then:
+**Start with:** `listAssets` (an app-level tool takes the app's id as `assetId`), then:
 
 - `asa_campaign_overview` for the campaigns;
 - `asa_search_term_mining` and `asa_wasted_spend` for the weekly routine;

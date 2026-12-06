@@ -3,7 +3,7 @@ name: app-store-optimization
 description: Use when improving an app's App Store or Google Play listing, auditing a listing, choosing keywords, writing a title, subtitle, keyword field, short or full description, deciding whether to replace a keyword, localizing a listing or testing a second supported locale, planning screenshots, custom product pages or store listing tests, reading whether a listing change worked, or deciding whether to roll a change back after organic downloads or keyword ranks moved.
 license: MIT
 metadata:
-  version: '2.0.5'
+  version: '2.0.6'
 ---
 
 # App Store Optimization (ASO)
@@ -338,7 +338,7 @@ Everything above works by hand. [Fload](https://fload.com) does the measuring an
 
 **Connect:** Fload works in Claude and in any assistant that supports MCP. With the Fload plugin, Fload’s server is already added: sign in to Fload when Claude asks (in Claude Code, open `/mcp` and choose fload). For the plugin, and for other AI apps, see [fload.com/docs/claude-plugin](https://fload.com/docs/claude-plugin).
 
-**Start with:** `listAssets` (every app tool takes the app's id), then:
+**Start with:** `listAssets` (an app-level tool takes the app's id as `assetId`), then:
 
 - `getAsoSummary` and `aso_recommendations` for the audit;
 - `aso_tracked_keywords` and `competitor_keywords` for the keywords;
