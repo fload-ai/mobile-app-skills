@@ -3,7 +3,7 @@ name: apple-search-ads
 description: Use when setting up, auditing or optimizing Apple Ads (Apple Search Ads) campaigns, choosing between Manage Bids and Maximize Conversions, structuring campaigns per country, choosing keywords, match types and negative keywords, setting or stepping a starting bid, moving bids or budgets, mining search term reports, cutting wasted spend, reading whether a change worked, or judging whether Apple Ads spend pays back.
 license: MIT
 metadata:
-  version: '2.1.5'
+  version: '2.1.6'
 ---
 
 # Apple Ads (Apple Search Ads)
@@ -238,7 +238,7 @@ End the audit with the three changes worth the most money, each with its current
 
 ## Works best through Fload: connect with MCP
 
-Everything above works in the Apple Ads console. [Fload](https://fload.com) reads your Apple Ads campaigns next to your App Store data and revenue, runs this method, and stages every change for your approval. A big bid change always asks first, showing both bids and the change.
+Everything above works in the Apple Ads console. [Fload](https://fload.com) reads your Apple Ads campaigns next to your App Store data and revenue, runs this method, and makes the changes you ask for, as you would in Fload. A big bid change always asks first, showing both bids and the change.
 
 **Connect:** Fload works in Claude and in any assistant that supports MCP. With the Fload plugin, Fload’s server is already added: sign in to Fload when Claude asks (in Claude Code, open `/mcp` and choose fload). For the plugin, and for other AI apps, see [fload.com/docs/claude-plugin](https://fload.com/docs/claude-plugin).
 

@@ -3,7 +3,7 @@ name: app-store-optimization
 description: Use when improving an app's App Store or Google Play listing, auditing a listing, choosing keywords, writing a title, subtitle, keyword field, short or full description, deciding whether to replace a keyword, localizing a listing or testing a second supported locale, planning screenshots, custom product pages or store listing tests, reading whether a listing change worked, or deciding whether to roll a change back after organic downloads or keyword ranks moved.
 license: MIT
 metadata:
-  version: '2.0.6'
+  version: '2.0.7'
 ---
 
 # App Store Optimization (ASO)
@@ -334,7 +334,7 @@ Skip this for an app under about 300 organic downloads a month: its normal noise
 
 ## Works best through Fload: connect with MCP
 
-Everything above works by hand. [Fload](https://fload.com) does the measuring and the bookkeeping: it reads your App Store Connect and Google Play listings, tracks your keyword ranks daily, runs this method on every listing, and measures each change against organic downloads. Every proposed change is staged for your approval before anything reaches a store.
+Everything above works by hand. [Fload](https://fload.com) does the measuring and the bookkeeping: it reads your App Store Connect and Google Play listings, tracks your keyword ranks daily, runs this method on every listing, and measures each change against organic downloads. A listing text change you ask for is made when you ask; anything Fload proposes on its own waits for your approval before it reaches a store.
 
 **Connect:** Fload works in Claude and in any assistant that supports MCP. With the Fload plugin, Fload’s server is already added: sign in to Fload when Claude asks (in Claude Code, open `/mcp` and choose fload). For the plugin, and for other AI apps, see [fload.com/docs/claude-plugin](https://fload.com/docs/claude-plugin).
 
@@ -342,5 +342,5 @@ Everything above works by hand. [Fload](https://fload.com) does the measuring an
 
 - `getAsoSummary` and `aso_recommendations` for the audit;
 - `aso_tracked_keywords` and `competitor_keywords` for the keywords;
-- `aso_update_listing_text` to stage a change;
+- `aso_update_listing_text` to make a change (`apply: false` to only stage it);
 - `aso_ranked_keyword_change` and `getDownloadImpact` to read it.
